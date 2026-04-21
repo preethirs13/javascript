@@ -1,0 +1,23 @@
+<html>
+<body id="page" style="transition: 0.5s;">
+  <h1>Toggle Theme</h1>
+  <button id="theme-btn">Switch Theme</button>
+
+  <script>
+    const themeBtn = document.querySelector("#theme-btn");
+    let isDarkMode = false;
+
+    themeBtn.addEventListener("click", () => {
+      if (isDarkMode === false) {
+        document.body.style.backgroundColor = "#333";
+        document.body.style.color = "white";
+        isDarkMode = true;
+      } else {
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+        isDarkMode = false;
+      }
+    });
+  </script>
+</body>
+</html>

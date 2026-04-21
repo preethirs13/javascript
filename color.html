@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="main-title">Original Heading</h1>
+  <button id="change-btn">Update Page</button>
+
+  <script>
+    
+    const title = document.querySelector("#main-title");
+    const button = document.querySelector("#change-btn");
+
+    
+    button.addEventListener("click", () => {
+      
+      title.innerText = "JavaScript is Awesome!";
+      title.style.color = "blue";
+      title.style.fontSize = "50px";
+    });
+  </script>
+</body>
+</html>

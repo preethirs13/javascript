@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+  <input type="text" id="user-input" placeholder="Type your name...">
+  <p id="greeting">Welcome to javascript!</p>
+
+  <script>
+    const inputField = document.querySelector("#user-input");
+    const greetingText = document.querySelector("#greeting");
+
+    
+    inputField.addEventListener("input", () => {
+      const name = inputField.value; 
+      greetingText.innerText = "Welcome, " + name + "!";
+    });
+  </script>
+</body>
+</html>
+
